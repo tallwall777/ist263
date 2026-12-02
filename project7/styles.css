@@ -89,6 +89,10 @@ img {
         text-align: center;
     }
 
+    nav a:not(:last-child)::after {
+        content: "";
+    }
+
     .content-row {
         flex-direction: column;
         text-align: center;
