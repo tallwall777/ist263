@@ -104,3 +104,12 @@ img {
         max-width: 400px;
     }
 }
+
+main {
+    margin: 0 auto;
+    padding: 30px;
+}
+.center-image {
+    display: block;
+    margin: 0 auto;
+}
