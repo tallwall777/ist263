@@ -51,6 +51,16 @@ h3 {
     padding: 25px;
 }
 
+.four-columns {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+.column {
+    flex: 1;
+    border: 2px solid red;
+    padding: 15px;
+}
 /* Left column */
 .text-content {
     flex: 1;
