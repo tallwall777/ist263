@@ -132,4 +132,11 @@ main {
 .center-image {
     display: block;
     margin: 0 auto;
+    opacity: 0;
+    animation: fadein 2s ease-in-out forwards;
+}
+
+@keyframes fadein {
+    from { opacity: 0; }
+    to { opacity: 1; }
 }
