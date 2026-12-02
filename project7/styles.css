@@ -4,6 +4,7 @@ body {
     color: hsl(0, 0%, 0%);
     font-family: Arial, Helvetica, sans-serif;
     margin: 10px;
+    font-size: 19px;
 }
 
 /* Navigation */
